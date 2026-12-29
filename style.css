@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+header {
+  background-color: #0f766e;
+  color: #ffffff;
+  padding: 1rem 0;
+}
+
+.navbar {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+}
+
+.nav-links a {
+  color: #e6fffa;
+  text-decoration: none;
+  font-weight: 500;
+  padding-bottom: 0.2rem;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+.hero,
+.page-header {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.hero h1,
+.page-header h1 {
+  color: #0f766e;
+  margin-bottom: 0.75rem;
+  font-size: 2rem;
+}
+
+.hero p,
+.page-header p {
+  margin-bottom: 1.25rem;
+  color: #374151;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #0f766e;
+  color: #ffffff;
+  padding: 0.65rem 1.25rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #115e59;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  color: #0f766e;
+  margin-bottom: 0.75rem;
+}
+
+.card p {
+  margin-bottom: 0.75rem;
+}
+
+.skills-list,
+.contact-list {
+  padding-left: 1.25rem;
+}
+
+.skills-list li,
+.contact-list li {
+  margin-bottom: 0.5rem;
+}
+
+.contact-list a {
+  color: #0f766e;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .hero h1,
+  .page-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .card,
+  .hero,
+  .page-header {
+    padding: 1.25rem;
+  }
+}
